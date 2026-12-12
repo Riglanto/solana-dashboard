@@ -1,68 +1,67 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-11 19:51:43 UTC · [dashboard](dashboard.html) · [machine-readable JSON](latest.json)_
+_Generated 2026-12-12 18:33:54 UTC · [dashboard](dashboard.html) · [machine-readable JSON](latest.json)_
 
 ## Executive summary
 
-As of the latest cycle, the network was in **epoch 1,111** (86.62% through); processing ~**2,286.9 tx/s**; at **209 ms** average slot time; SOL traded at **$56.14**; DeFi: TVL **$4.00B**, 24h DEX volume **$1.52B**, stablecoin supply **$13.34B**; validators: **636 active**, 42 delinquent (0.02% of stake).
+As of the latest cycle, the network was in **epoch 1,112** (74.89% through); processing ~**2,062.8 tx/s**; at **213 ms** average slot time; SOL traded at **$57.34**; DeFi: TVL **$4.04B**, 24h DEX volume **$1.53B**, stablecoin supply **$13.24B**; validators: **636 active**, 45 delinquent (0.24% of stake).
 
 ## What changed
 
-### Metrics — since 2026-12-10 18:34:32 UTC
+### Metrics — since 2026-12-11 19:51:43 UTC
 
 | Metric | Before | After | Δ |
 | --- | --- | --- | --- |
-| TPS (latest) | 1,860.5 | 2,286.9 | +22.9% |
-| TPS (5-sample avg) | 2,003.7 | 1,953.6 | -2.5% |
-| Avg slot time | 217 ms | 209 ms | -3.8% |
-| Epoch | 1,110 | 1,111 | +1 |
-| Current slot | 479,902,065 | 480,326,184 | +424,119 |
-| Epoch progress | 88.44% | 86.62% | -1.82 pp |
-| Active validators | 637 | 636 | -1 |
-| Delinquent validators | 38 | 42 | +4 |
-| Solana TVL | $4.10B | $4.00B | -2.4% |
-| DEX volume (24h) | $1.85B | $1.52B | -17.9% |
-| SOL price | $59.08 | $56.14 | -5.0% |
+| TPS (latest) | 2,286.9 | 2,062.8 | -9.8% |
+| TPS (5-sample avg) | 1,953.6 | 2,056.5 | +5.3% |
+| Avg slot time | 209 ms | 213 ms | +1.8% |
+| Epoch | 1,111 | 1,112 | +1 |
+| Current slot | 480,326,184 | 480,707,509 | +381,325 |
+| Epoch progress | 86.62% | 74.89% | -11.73 pp |
+| Delinquent validators | 42 | 45 | +3 |
+| Delinquent stake | 0.02% | 0.24% | +0.22 pp |
+| SOL price | $56.14 | $57.34 | +2.1% |
+| Alpenglow repo stars | — | 152 | first measurement |
 
-### Governance — since 2026-12-10 18:34:32 UTC
+### Governance — since 2026-12-11 19:51:43 UTC
 
-- **simd 0525 status**: `Activated` → `unavailable`
+- **simd 0525 status**: `unavailable` → `Activated`
 
-- **alpenglow**: `Active development (open source)` → `status unavailable`
+- **alpenglow**: `status unavailable` → `Active development (open source)`
 
 ## Network
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **Current slot** | 480,326,184 | — | solana-rpc |
-| **Epoch** | 1,111 | — | solana-rpc |
-| **Epoch progress** | 86.62% | % | solana-rpc |
-| **TPS (latest)** | 2,286.9 | — | solana-rpc |
-| **TPS (5-sample avg)** | 1,953.6 | — | solana-rpc |
-| **Avg slot time** | 209 ms | ms | solana-rpc |
+| **Current slot** | 480,707,509 | — | solana-rpc |
+| **Epoch** | 1,112 | — | solana-rpc |
+| **Epoch progress** | 74.89% | % | solana-rpc |
+| **TPS (latest)** | 2,062.8 | — | solana-rpc |
+| **TPS (5-sample avg)** | 2,056.5 | — | solana-rpc |
+| **Avg slot time** | 213 ms | ms | solana-rpc |
 
 ## Validators
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
 | **Active validators** | 636 | — | solana-rpc |
-| **Delinquent validators** | 42 | — | solana-rpc |
-| **Total stake** | 412.17M SOL | SOL | solana-rpc |
-| **Delinquent stake** | 0.02% | % | solana-rpc |
+| **Delinquent validators** | 45 | — | solana-rpc |
+| **Total stake** | 414.70M SOL | SOL | solana-rpc |
+| **Delinquent stake** | 0.24% | % | solana-rpc |
 
 ## Market
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **SOL price** | $56.14 | USD | coingecko |
+| **SOL price** | $57.34 | USD | coingecko |
 
 ## DeFi
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **Solana TVL** | $4.00B | USD | defillama |
-| **DEX volume (24h)** | $1.52B | USD | defillama |
-| **Stablecoin supply** | $13.34B | USD | defillama |
+| **Solana TVL** | $4.04B | USD | defillama |
+| **DEX volume (24h)** | $1.53B | USD | defillama |
+| **Stablecoin supply** | $13.24B | USD | defillama |
 
 ## On-chain
 
@@ -75,14 +74,18 @@ As of the latest cycle, the network was in **epoch 1,111** (86.62% through); pro
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **Alpenglow repo stars** | — | — | unavailable |
+| **Alpenglow repo stars** | 152 | — | github.com/anza-xyz/alpenglow |
 
 ## Upgrades & governance
 
 | Item | Status | Tracked from |
 | --- | --- | --- |
-| SIMD-0525 status | unavailable | state snapshot |
-| Alpenglow (consensus) | status unavailable | state snapshot |
+| SIMD-0525 | SIMD-0525 Reduce Slot Times | state snapshot |
+| SIMD-0525 status | Activated | state snapshot |
+| SIMD-0525 created | 2026-05-01 | state snapshot |
+| Alpenglow (consensus) | Active development (open source) | state snapshot |
+| Alpenglow last push | 2026-08-10 | state snapshot |
+| Alpenglow repo stars | 152 | github.com/anza-xyz/alpenglow |
 
 ## Sources & methodology
 
