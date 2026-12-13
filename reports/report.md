@@ -1,67 +1,59 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-12 18:33:54 UTC · [dashboard](dashboard.html) · [machine-readable JSON](latest.json)_
+_Generated 2026-12-13 18:01:54 UTC · [dashboard](dashboard.html) · [machine-readable JSON](latest.json)_
 
 ## Executive summary
 
-As of the latest cycle, the network was in **epoch 1,112** (74.89% through); processing ~**2,062.8 tx/s**; at **213 ms** average slot time; SOL traded at **$57.34**; DeFi: TVL **$4.04B**, 24h DEX volume **$1.53B**, stablecoin supply **$13.24B**; validators: **636 active**, 45 delinquent (0.24% of stake).
+As of the latest cycle, the network was in **epoch 1,113** (65.97% through); processing ~**1,726.1 tx/s**; at **214 ms** average slot time; SOL traded at **$57.80**; DeFi: TVL **$4.04B**, 24h DEX volume **$988.69M**, stablecoin supply **$13.29B**; validators: **637 active**, 45 delinquent (0.12% of stake).
 
 ## What changed
 
-### Metrics — since 2026-12-11 19:51:43 UTC
+### Metrics — since 2026-12-12 18:33:54 UTC
 
 | Metric | Before | After | Δ |
 | --- | --- | --- | --- |
-| TPS (latest) | 2,286.9 | 2,062.8 | -9.8% |
-| TPS (5-sample avg) | 1,953.6 | 2,056.5 | +5.3% |
-| Avg slot time | 209 ms | 213 ms | +1.8% |
-| Epoch | 1,111 | 1,112 | +1 |
-| Current slot | 480,326,184 | 480,707,509 | +381,325 |
-| Epoch progress | 86.62% | 74.89% | -11.73 pp |
-| Delinquent validators | 42 | 45 | +3 |
-| Delinquent stake | 0.02% | 0.24% | +0.22 pp |
-| SOL price | $56.14 | $57.34 | +2.1% |
-| Alpenglow repo stars | — | 152 | first measurement |
-
-### Governance — since 2026-12-11 19:51:43 UTC
-
-- **simd 0525 status**: `unavailable` → `Activated`
-
-- **alpenglow**: `status unavailable` → `Active development (open source)`
+| TPS (latest) | 2,062.8 | 1,726.1 | -16.3% |
+| TPS (5-sample avg) | 2,056.5 | 1,632.7 | -20.6% |
+| Epoch | 1,112 | 1,113 | +1 |
+| Current slot | 480,707,509 | 481,100,969 | +393,460 |
+| Epoch progress | 74.89% | 65.97% | -8.92 pp |
+| Active validators | 636 | 637 | +1 |
+| Delinquent stake | 0.24% | 0.12% | -0.12 pp |
+| DEX volume (24h) | $1.53B | $988.69M | -35.4% |
 
 ## Network
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **Current slot** | 480,707,509 | — | solana-rpc |
-| **Epoch** | 1,112 | — | solana-rpc |
-| **Epoch progress** | 74.89% | % | solana-rpc |
-| **TPS (latest)** | 2,062.8 | — | solana-rpc |
-| **TPS (5-sample avg)** | 2,056.5 | — | solana-rpc |
-| **Avg slot time** | 213 ms | ms | solana-rpc |
+| **Current slot** | 481,100,969 | — | solana-rpc |
+| **Epoch** | 1,113 | — | solana-rpc |
+| **Epoch progress** | 65.97% | % | solana-rpc |
+| **TPS (latest)** | 1,726.1 | — | solana-rpc |
+| **TPS (5-sample avg)** | 1,632.7 | — | solana-rpc |
+| **Avg slot time** | 214 ms | ms | solana-rpc |
 
 ## Validators
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **Active validators** | 636 | — | solana-rpc |
+| **Active validators** | 637 | — | solana-rpc |
 | **Delinquent validators** | 45 | — | solana-rpc |
-| **Total stake** | 414.70M SOL | SOL | solana-rpc |
-| **Delinquent stake** | 0.24% | % | solana-rpc |
+| **Total stake** | 414.63M SOL | SOL | solana-rpc |
+| **Delinquent stake** | 0.12% | % | solana-rpc |
 
 ## Market
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
-| **SOL price** | $57.34 | USD | coingecko |
+| **SOL price** | $57.80 | USD | coingecko |
 
 ## DeFi
 
 | Metric | Value | Unit | Source |
 | --- | --- | --- | --- |
 | **Solana TVL** | $4.04B | USD | defillama |
-| **DEX volume (24h)** | $1.53B | USD | defillama |
-| **Stablecoin supply** | $13.24B | USD | defillama |
+| **DEX volume (24h)** | $988.69M | USD | defillama |
+| **Stablecoin supply** | $13.29B | USD | defillama |
 
 ## On-chain
 
