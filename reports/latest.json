@@ -1,151 +1,165 @@
 {
-  "collected_at": "2026-12-16T14:37:12.812450+00:00",
-  "cycle": "20261216T143712Z",
+  "collected_at": "2026-12-17T10:08:08.453142+00:00",
+  "cycle": "20261217T100808Z",
   "metrics": {
     "network.tps": {
       "key": "network.tps",
-      "value": 2013.4833333333333,
+      "value": 1277.6,
       "unit": null,
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "TPS (latest)",
       "category": "Network",
       "definition": "numTransactions / samplePeriodSecs of the most recent getRecentPerformanceSamples entry."
     },
     "network.tps_avg_5": {
       "key": "network.tps_avg_5",
-      "value": 2170.67,
+      "value": 1462.3866666666668,
       "unit": null,
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "TPS (5-sample avg)",
       "category": "Network",
       "definition": "Sum of numTransactions over sum of samplePeriodSecs across the last 5 performance samples."
     },
     "network.avg_slot_time_ms": {
       "key": "network.avg_slot_time_ms",
-      "value": 221.4022140221402,
+      "value": 215.05376344086022,
       "unit": "ms",
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Avg slot time",
       "category": "Network",
       "definition": "samplePeriodSecs / numSlots * 1000 from the most recent performance sample."
     },
     "network.epoch": {
       "key": "network.epoch",
-      "value": 1116,
+      "value": 1117,
       "unit": null,
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Epoch",
       "category": "Network",
       "definition": "Current epoch number from getEpochInfo."
     },
     "network.current_slot": {
       "key": "network.current_slot",
-      "value": 482240497,
+      "value": 482566369,
       "unit": null,
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Current slot",
       "category": "Network",
       "definition": "Latest confirmed slot from getSlot (RPC)."
     },
     "network.epoch_progress_pct": {
       "key": "network.epoch_progress_pct",
-      "value": 29.74467592592593,
+      "value": 5.17800925925926,
       "unit": "%",
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Epoch progress",
       "category": "Network",
       "definition": "slotIndex / slotsInEpoch * 100 from getEpochInfo."
     },
     "validators.active_count": {
       "key": "validators.active_count",
-      "value": 635,
+      "value": 638,
       "unit": null,
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Active validators",
       "category": "Validators",
       "definition": "Count of active vote accounts from getVoteAccounts."
     },
     "validators.delinquent_count": {
       "key": "validators.delinquent_count",
-      "value": 47,
+      "value": 45,
       "unit": null,
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Delinquent validators",
       "category": "Validators",
       "definition": "Count of delinquent vote accounts from getVoteAccounts."
     },
     "validators.total_stake_sol": {
       "key": "validators.total_stake_sol",
-      "value": 415897404.02163786,
+      "value": 413133586.2923467,
       "unit": "SOL",
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Total stake",
       "category": "Validators",
       "definition": "Sum of stake (active + delinquent) in SOL from getVoteAccounts."
     },
     "validators.delinquent_stake_pct": {
       "key": "validators.delinquent_stake_pct",
-      "value": 0.31724707278305075,
+      "value": 0.012153212778598564,
       "unit": "%",
       "source": "solana-rpc(https://api.mainnet-beta.solana.com)",
-      "collected_at": "2026-12-16T14:37:12.817849+00:00",
+      "collected_at": "2026-12-17T10:08:08.455407+00:00",
       "label": "Delinquent stake",
       "category": "Validators",
       "definition": "Delinquent stake / total stake * 100."
     },
     "defi.solana_tvl_usd": {
       "key": "defi.solana_tvl_usd",
-      "value": 3890285206.576267,
+      "value": 3951984394.3160267,
       "unit": "USD",
       "source": "defillama",
-      "collected_at": "2026-12-16T14:37:13.299151+00:00",
+      "collected_at": "2026-12-17T10:08:08.830444+00:00",
       "label": "Solana TVL",
       "category": "DeFi",
       "definition": "Total value locked on Solana from DefiLlama /v2/chains."
     },
     "defi.dex_volume_24h_usd": {
       "key": "defi.dex_volume_24h_usd",
-      "value": 1705558158.8,
+      "value": 1571828354.75,
       "unit": "USD",
       "source": "defillama",
-      "collected_at": "2026-12-16T14:37:13.299151+00:00",
+      "collected_at": "2026-12-17T10:08:08.830444+00:00",
       "label": "DEX volume (24h)",
       "category": "DeFi",
       "definition": "Sum of totalVolume24h across Solana DEXes from DefiLlama /overview/dexs."
     },
     "defi.stablecoin_supply_usd": {
       "key": "defi.stablecoin_supply_usd",
-      "value": 13022371583.59086,
+      "value": 13077252554.103708,
       "unit": "USD",
       "source": "defillama",
-      "collected_at": "2026-12-16T14:37:13.299151+00:00",
+      "collected_at": "2026-12-17T10:08:08.830444+00:00",
       "label": "Stablecoin supply",
       "category": "DeFi",
       "definition": "Sum of peggedUSD balances on Solana from DefiLlama stablecoins."
     },
     "market.sol_price_usd": {
       "key": "market.sol_price_usd",
-      "value": 54.66,
+      "value": 56.38,
       "unit": "USD",
       "source": "coingecko",
-      "collected_at": "2026-12-16T14:37:16.728069+00:00",
+      "collected_at": "2026-12-17T10:08:12.149939+00:00",
       "label": "SOL price",
       "category": "Market",
       "definition": "USD spot price from CoinGecko simple/price."
+    },
+    "upgrade.alpenglow_stars": {
+      "key": "upgrade.alpenglow_stars",
+      "value": 152.0,
+      "unit": null,
+      "source": "github.com/anza-xyz/alpenglow",
+      "collected_at": "2026-12-17T10:08:12.530571+00:00",
+      "label": "Alpenglow repo stars",
+      "category": "Upgrades",
+      "definition": "Stargazer count of github.com/anza-xyz/alpenglow \u2014 a proxy for interest in the Alpenglow consensus initiative."
     }
   },
   "state": {
-    "upgrade.simd_0525_status": "unavailable",
+    "upgrade.simd_0525": "SIMD-0525 Reduce Slot Times",
+    "upgrade.simd_0525_status": "Activated",
+    "upgrade.simd_0525_created": "2026-05-01",
     "upgrade.simd_0525_source": "github.com/solana-foundation/solana-improvement-documents",
-    "upgrade.alpenglow": "status unavailable"
+    "upgrade.alpenglow": "Active development (open source)",
+    "upgrade.alpenglow_last_push": "2026-08-10",
+    "upgrade.alpenglow_source": "github.com/anza-xyz/alpenglow"
   }
 }
